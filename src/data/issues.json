@@ -360,20 +360,6 @@
           "closedAt": "2026-11-04T23:24:23Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/61",
           "reply": null
-        },
-        {
-          "number": 58,
-          "title": "아이템 색깔 오류",
-          "category": "버그",
-          "state": "closed",
-          "labels": [
-            "user-feedback",
-            "버그"
-          ],
-          "createdAt": "2026-09-06T02:04:01Z",
-          "closedAt": "2026-09-11T02:28:38Z",
-          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/58",
-          "reply": "정상적으로 작동하는것으로 보임."
         }
       ]
     },
@@ -393,7 +379,7 @@
           "createdAt": "2026-08-14T17:53:42Z",
           "closedAt": "2026-08-16T05:53:33Z",
           "url": "https://github.com/kyhong222/mapleland-coin-calculator/issues/2",
-          "reply": null
+          "reply": "완료"
         }
       ]
     }
