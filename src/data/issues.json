@@ -169,6 +169,83 @@
       "url": "https://item.mapleland.st",
       "issues": [
         {
+          "number": 171,
+          "title": "속성스태프 재확인",
+          "category": null,
+          "state": "open",
+          "labels": [],
+          "createdAt": "2026-11-17T17:32:21Z",
+          "closedAt": null,
+          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/171",
+          "reply": null
+        },
+        {
+          "number": 169,
+          "title": "캡틴 속성캡슐 적용",
+          "category": null,
+          "state": "open",
+          "labels": [],
+          "createdAt": "2026-11-17T14:56:56Z",
+          "closedAt": null,
+          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/169",
+          "reply": null
+        },
+        {
+          "number": 163,
+          "title": "도핑 UI 개선",
+          "category": null,
+          "state": "open",
+          "labels": [],
+          "createdAt": "2026-11-17T14:26:02Z",
+          "closedAt": null,
+          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/163",
+          "reply": null
+        },
+        {
+          "number": 162,
+          "title": "체인라이트닝과 에너지오브의 전이된 데미지도 추가",
+          "category": null,
+          "state": "open",
+          "labels": [],
+          "createdAt": "2026-11-17T14:23:01Z",
+          "closedAt": null,
+          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/162",
+          "reply": null
+        },
+        {
+          "number": 161,
+          "title": "아이템 제작시 첫 화면에서 모든 아이템 다 보이게하고 검색 가능하게",
+          "category": null,
+          "state": "open",
+          "labels": [],
+          "createdAt": "2026-11-17T14:22:23Z",
+          "closedAt": null,
+          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/161",
+          "reply": null
+        },
+        {
+          "number": 160,
+          "title": "몹 즐겨찾기 추가",
+          "category": null,
+          "state": "open",
+          "labels": [],
+          "createdAt": "2026-11-17T14:22:09Z",
+          "closedAt": null,
+          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/160",
+          "reply": null
+        },
+        {
+          "number": 159,
+          "title": "피어싱 방컷 개선의견",
+          "category": null,
+          "state": "open",
+          "labels": [],
+          "createdAt": "2026-11-17T14:21:20Z",
+          "closedAt": null,
+          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/159",
+          "reply": null
+        },
+        {
           "number": 145,
           "title": "켄타 파티퀘스트 피아누스 몬스터",
           "category": null,
@@ -183,10 +260,10 @@
           "number": 144,
           "title": "매직가드 사용 중 피격 시 MP소모량도 표기",
           "category": null,
-          "state": "open",
+          "state": "closed",
           "labels": [],
           "createdAt": "2026-11-12T02:00:10Z",
-          "closedAt": null,
+          "closedAt": "2026-11-17T14:19:41Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/144",
           "reply": null
         },
@@ -218,12 +295,12 @@
           "number": 94,
           "title": "아이템 세팅 공유용 캡쳐/이미지 내보내기 기능",
           "category": "건의",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "건의"
           ],
           "createdAt": "2026-09-21T08:04:29Z",
-          "closedAt": null,
+          "closedAt": "2026-11-17T14:19:47Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/94",
           "reply": null
         },
@@ -319,47 +396,6 @@
           "closedAt": "2026-09-18T09:27:02Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/76",
           "reply": "81 개선함"
-        },
-        {
-          "number": 70,
-          "title": "썬콜 앰플오류",
-          "category": "버그",
-          "state": "closed",
-          "labels": [
-            "user-feedback",
-            "버그"
-          ],
-          "createdAt": "2026-09-11T05:24:19Z",
-          "closedAt": "2026-09-11T13:25:13Z",
-          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/70",
-          "reply": "재수정 완료"
-        },
-        {
-          "number": 62,
-          "title": "소울마스터 마스터리 미적용",
-          "category": "버그",
-          "state": "closed",
-          "labels": [
-            "user-feedback"
-          ],
-          "createdAt": "2026-09-10T08:32:14Z",
-          "closedAt": "2026-09-11T02:27:49Z",
-          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/62",
-          "reply": "숙련도 50%는 기본숙련도 10% + 마스터리로 얻는 숙련도 50%라 그렇습니다. 곧 세부 스탯창에 숙련도 등 다양한 옵션을 표기해서 좀더 직관적으로 선보일 예정입니다."
-        },
-        {
-          "number": 61,
-          "title": "모바일 최적화 요청",
-          "category": "버그",
-          "state": "closed",
-          "labels": [
-            "user-feedback",
-            "버그"
-          ],
-          "createdAt": "2026-09-08T04:09:57Z",
-          "closedAt": "2026-11-04T23:24:23Z",
-          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/61",
-          "reply": null
         }
       ]
     },
