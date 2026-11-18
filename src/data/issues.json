@@ -183,67 +183,67 @@
           "number": 169,
           "title": "캡틴 속성캡슐 적용",
           "category": null,
-          "state": "open",
+          "state": "closed",
           "labels": [],
           "createdAt": "2026-11-17T14:56:56Z",
-          "closedAt": null,
+          "closedAt": "2026-11-18T08:03:07Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/169",
-          "reply": null
+          "reply": "172"
         },
         {
           "number": 163,
           "title": "도핑 UI 개선",
           "category": null,
-          "state": "open",
+          "state": "closed",
           "labels": [],
           "createdAt": "2026-11-17T14:26:02Z",
-          "closedAt": null,
+          "closedAt": "2026-11-18T08:03:27Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/163",
-          "reply": null
+          "reply": "168"
         },
         {
           "number": 162,
           "title": "체인라이트닝과 에너지오브의 전이된 데미지도 추가",
           "category": null,
-          "state": "open",
+          "state": "closed",
           "labels": [],
           "createdAt": "2026-11-17T14:23:01Z",
-          "closedAt": null,
+          "closedAt": "2026-11-18T08:03:34Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/162",
-          "reply": null
+          "reply": "166"
         },
         {
           "number": 161,
           "title": "아이템 제작시 첫 화면에서 모든 아이템 다 보이게하고 검색 가능하게",
           "category": null,
-          "state": "open",
+          "state": "closed",
           "labels": [],
           "createdAt": "2026-11-17T14:22:23Z",
-          "closedAt": null,
+          "closedAt": "2026-11-18T08:03:42Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/161",
-          "reply": null
+          "reply": "164"
         },
         {
           "number": 160,
           "title": "몹 즐겨찾기 추가",
           "category": null,
-          "state": "open",
+          "state": "closed",
           "labels": [],
           "createdAt": "2026-11-17T14:22:09Z",
-          "closedAt": null,
+          "closedAt": "2026-11-18T08:03:49Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/160",
-          "reply": null
+          "reply": "165"
         },
         {
           "number": 159,
           "title": "피어싱 방컷 개선의견",
           "category": null,
-          "state": "open",
+          "state": "closed",
           "labels": [],
           "createdAt": "2026-11-17T14:21:20Z",
-          "closedAt": null,
+          "closedAt": "2026-11-18T08:04:08Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/159",
-          "reply": null
+          "reply": "167"
         },
         {
           "number": 145,
