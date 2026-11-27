@@ -369,33 +369,6 @@
           "closedAt": "2026-09-17T11:40:29Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/78",
           "reply": "79 해결"
-        },
-        {
-          "number": 77,
-          "title": "세팅 완료후 최종 스공은 어디에 표기가 되나요 ?",
-          "category": "기타",
-          "state": "closed",
-          "labels": [
-            "user-feedback"
-          ],
-          "createdAt": "2026-09-15T15:45:38Z",
-          "closedAt": "2026-09-15T16:08:41Z",
-          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/77",
-          "reply": "우측 공격력 계산 UI에 표기 표기 데미지 보시면 됩니다."
-        },
-        {
-          "number": 76,
-          "title": "안녕하세요. 파풀 dpm이 뭔가 맞나싶어 여쭤봅니다.",
-          "category": "기타",
-          "state": "closed",
-          "labels": [
-            "user-feedback",
-            "기타"
-          ],
-          "createdAt": "2026-09-15T00:50:21Z",
-          "closedAt": "2026-09-18T09:27:02Z",
-          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/76",
-          "reply": "81 개선함"
         }
       ]
     },
