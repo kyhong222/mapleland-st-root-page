@@ -355,20 +355,6 @@
           "closedAt": "2026-09-21T07:14:46Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/80",
           "reply": "인게임 스공이랑 표기데미지가 차이가 난다면 세팅이 정확하게 되지 않았을 수 있습니다. 혹시 나로 유저시라면 표창을 등록하셨는지 확인 부탁드리며, 차이가 더 있을경우 이미지를 제공해주시면 도움드릴수 있을 것 같습니다."
-        },
-        {
-          "number": 78,
-          "title": "용천권 요구 dex 없음",
-          "category": "버그",
-          "state": "closed",
-          "labels": [
-            "user-feedback",
-            "버그"
-          ],
-          "createdAt": "2026-09-17T06:49:53Z",
-          "closedAt": "2026-09-17T11:40:29Z",
-          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/78",
-          "reply": "79 해결"
         }
       ]
     },
