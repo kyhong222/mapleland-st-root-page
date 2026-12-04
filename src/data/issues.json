@@ -316,32 +316,6 @@
           "closedAt": "2026-11-04T23:24:14Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/93",
           "reply": null
-        },
-        {
-          "number": 92,
-          "title": "배틀메이지 스킬/버프/장비 데이터 추가 + 레볼루션 스태프(1382101) 반영",
-          "category": "기타",
-          "state": "closed",
-          "labels": [
-            "건의"
-          ],
-          "createdAt": "2026-09-21T08:04:01Z",
-          "closedAt": "2026-11-04T23:24:32Z",
-          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/92",
-          "reply": null
-        },
-        {
-          "number": 91,
-          "title": "부메랑 스탭·드래곤스트라이크·피스트·데몰리션·스내치 공속 데이터 보완",
-          "category": "기타",
-          "state": "open",
-          "labels": [
-            "버그"
-          ],
-          "createdAt": "2026-09-21T08:03:46Z",
-          "closedAt": null,
-          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/91",
-          "reply": null
         }
       ]
     },
