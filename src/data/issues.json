@@ -303,19 +303,6 @@
           "closedAt": "2026-11-17T14:19:47Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/94",
           "reply": null
-        },
-        {
-          "number": 93,
-          "title": "속성추가피해%(냉기/화염/번개/독/무속성) 옵션이 데미지 계산에 반영되지 않음",
-          "category": "기타",
-          "state": "closed",
-          "labels": [
-            "건의"
-          ],
-          "createdAt": "2026-09-21T08:04:16Z",
-          "closedAt": "2026-11-04T23:24:14Z",
-          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/93",
-          "reply": null
         }
       ]
     },
