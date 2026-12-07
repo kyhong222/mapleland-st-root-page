@@ -277,32 +277,6 @@
           "closedAt": "2026-11-06T02:45:26Z",
           "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/108",
           "reply": null
-        },
-        {
-          "number": 95,
-          "title": "\"다른 기기에서 더 새 버전으로 저장했습니다\" 메시지가 지속적으로 노출됨",
-          "category": "버그",
-          "state": "closed",
-          "labels": [
-            "버그"
-          ],
-          "createdAt": "2026-09-21T08:04:43Z",
-          "closedAt": "2026-09-21T08:25:10Z",
-          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/95",
-          "reply": "원인 확인됨 — 코드 버그 아님. MSGTOONEW(\"다른 기기에서 더 새 버전으로...\")는 클라이언트의 CLOUDSCHEMAVERSION이 서버에 저장된 schemaversion보다 낮을 때 뜨는 안전장치다(src/store/cloudSchema.ts:24, src/data/cloud/sync.ts:225-228).…"
-        },
-        {
-          "number": 94,
-          "title": "아이템 세팅 공유용 캡쳐/이미지 내보내기 기능",
-          "category": "건의",
-          "state": "closed",
-          "labels": [
-            "건의"
-          ],
-          "createdAt": "2026-09-21T08:04:29Z",
-          "closedAt": "2026-11-17T14:19:47Z",
-          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/94",
-          "reply": null
         }
       ]
     },
