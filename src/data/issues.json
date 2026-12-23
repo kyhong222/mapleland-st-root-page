@@ -169,6 +169,45 @@
       "url": "https://item.mapleland.st",
       "issues": [
         {
+          "number": 225,
+          "title": "버서크 on/off 변경 반영 — 켜면 최대 HP 50%로 감소",
+          "category": "건의",
+          "state": "closed",
+          "labels": [
+            "claude-feedback"
+          ],
+          "createdAt": "2026-12-23T06:22:18Z",
+          "closedAt": "2026-12-23T06:32:14Z",
+          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/225",
+          "reply": "@claude 1. damage는 그대로임 2. a 3. passive 그대로 유지 4. 하이퍼바디 적용된 최종체력의 50%로 변경하면됨 데미지는 변경점이 없어서 그대로일것임 체력조건만 추가로 붙는것"
+        },
+        {
+          "number": 223,
+          "title": "공유 카드 캡처 복사 시 문스톤링 3캐럿 아이콘 누락",
+          "category": "버그",
+          "state": "closed",
+          "labels": [
+            "claude-feedback"
+          ],
+          "createdAt": "2026-12-23T04:51:09Z",
+          "closedAt": "2026-12-23T05:02:47Z",
+          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/223",
+          "reply": "경과 — 원인 확정 · 수정 완료 원인 CORS가 막힌 원인은 서버가 아니라 캐시였습니다. 응답 헤더를 직접 확인한 결과는 이렇습니다. - maplestory.io는 요청에 Origin이 있을 때만 access-control-allow-origin: 를 붙입니다. Origin이 없으면 이 헤더를 뺍니다. - 응답에 Va…"
+        },
+        {
+          "number": 220,
+          "title": "공유 카드 캡처 복사·이미지 저장 실패(PC·모바일)",
+          "category": "버그",
+          "state": "closed",
+          "labels": [
+            "claude-feedback"
+          ],
+          "createdAt": "2026-12-23T04:31:02Z",
+          "closedAt": "2026-12-23T04:47:17Z",
+          "url": "https://github.com/kyhong222/mapleland-setting-v2/issues/220",
+          "reply": "@claude 1. 이전빌드의 로그임 2. 두 주소 모두 내 PC에서는 잘뜸 3. 생략"
+        },
+        {
           "number": 208,
           "title": "법사 10렙대 한벌옷 추가",
           "category": "기타",
